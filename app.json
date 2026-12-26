@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Pocket",
+    "slug": "p4ff34013d89f40b7bf4f1c943b295848",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "scheme": "p4ff34013d89f40b7bf4f1c943b295848",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "requireFullScreen": true,
+      "bundleIdentifier": "app.reactappbuilder.bn8r85"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "./plugins/lovable-android-min-sdk",
+      "expo-router",
+      "expo-asset",
+      "expo-web-browser",
+      "expo-font"
+    ],
+    "android": {
+      "package": "app.reactappbuilder.bn8r85"
+    }
+  }
+}
